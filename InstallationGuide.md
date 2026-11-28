@@ -1,13 +1,12 @@
-# 📦 Installation Guide – Cat in the Box (Nintendo Switch)
+# Installation Guide – Cat in the Box
 
-> ⚠️ **This game requires a modded Nintendo Switch.**  
-> It will NOT work on an unmodified console.
+> **This game requires a modded Nintendo Switch.**  
 
 Follow these steps carefully. Do not skip steps. Do not improvise.
 
 ---
 
-## ✅ What You Need
+## What You Need
 - A **modded Nintendo Switch**
 - A **microSD card** inside your Switch
 - A **computer** (Windows, macOS, or Linux)
@@ -17,9 +16,9 @@ Follow these steps carefully. Do not skip steps. Do not improvise.
 
 ---
 
-## 🪜 Step-by-Step Installation
+## Step-by-Step Installation
 
-### 1️⃣ Download the Files
+### Download the Files
 Download:
 - `Catinthe.nro`
 - the `game` folder
@@ -30,7 +29,7 @@ Make sure:
 
 ---
 
-### 2️⃣ Connect Your Switch to Your Computer
+### Connect Your Switch to Your Computer
 - Open USB File Transfer app and connect to your PC **or**
 - Remove the microSD card and insert it into your computer
 
@@ -38,7 +37,7 @@ Either method is fine.
 
 ---
 
-### 3️⃣ Open the `switch` Folder
+### Open the `switch` Folder
 On the microSD card:
 - Open the folder named **`switch`**
 
@@ -50,28 +49,22 @@ Example:
 
 ---
 
-### 4️⃣ Copy the Files (IMPORTANT)
+### Copy the Files (IMPORTANT)
 Inside the **`switch`** folder:
 
 - Place `Catinthe.nro` directly into the `switch` folder
 - Place the **entire** `game` folder into the `switch` folder
 
-✅ Correct structure:
+Correct structure:
 /switch/
 ├─ CatintheBox.nro
 ├─ game/
-
-
-❌ Incorrect:
-- `Catinthe.nro` inside the `game` folder
-- `game` inside another folder then 'switch'
-- Renaming files or folders
 
 Do **not** rename anything.
 
 ---
 
-### 5️⃣ Launch the Game
+### Launch the Game
 1. Safely eject the microSD card (if removed)
 2. Insert it back into the Switch (if needed)
 3. Boot your Switch
@@ -82,7 +75,7 @@ The game should now start.
 
 ---
 
-## 🆘 If It Doesn’t Work
+## If It Doesn’t Work
 - Double-check the folder structure
 - Make sure the Switch is modded
 - Make sure the files are not inside a zip
